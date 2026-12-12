@@ -1,0 +1,1 @@
+{"dependencies":{"playwright":"^1.49.0"},"description":"Screenshot and play-test tooling for Cinder Archive (not part of the game).","name":"cinder-archive-tools","private":true,"type":"module"}
